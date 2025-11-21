@@ -8,6 +8,7 @@
 		$("div.field--name-recur-type").css("margin-top", "50px");
 		
 		$("div.field--name-recur-type fieldset legend span").text("Choose Your Event Type");
+		$("div.field--name-recur-type label[for='edit-recur-type-daily-recurring-date']").text("Single or Daily Event	");
     }
   }
 })(jQuery, Drupal);

@@ -64,3 +64,84 @@ form#group-group-edit-form div.field--name-field-contact-details div.ck-editor__
 
 /* Subscribers page - remove left padding from roles column */
 div.groups-group-members table tbody td.views-field-group-roles ul {padding-left: 0;}
+
+/* Edit an event instance */
+div.edit_event_instance div.lalg-event-series-text-block {
+	background-color: #f6f8fc;
+    padding: 10px;
+    margin: 20px 0;
+	border: 1px solid #3270c5;  
+}
+div.edit_event_instance div.lalg-event-series-text-block header p {
+	margin-top: 6px;
+}
+div.edit_event_instance div.lalg-event-series-text-block h2 {
+	margin: 0;
+    font-size: 1.4em;
+    text-decoration: underline;
+}
+div.edit_event_instance div.lalg-event-series-text-block div.lalg-view-event-series-text div.views-field-field-series-title {
+	font-size: 1.3em;
+    margin: 16px 0 16px 0;
+}
+div.edit_event_instance div.lalg-event-series-text-block div.lalg-view-event-series-text div.views-field-field-series-title span.views-label-field-series-title {
+	font-weight: bold;
+}
+div.edit_event_instance div.lalg-event-series-text-block div.lalg-view-event-series-text div.views-field-field-series-description span.views-label-field-series-description {
+	font-size: 1.3em;
+    font-weight: bold;
+}
+div.edit_event_instance div.lalg-event-series-text-block span.views-label.views-label-edit-eventseries {
+    display: block;
+}
+
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.event-notifications div.event-notification-message {
+	display: none;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form {
+    margin-top: 50px;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.field--name-date {
+	padding-top: 12px;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.field--name-date legend {
+    font-size: 1.3em;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.field--name-date div.fieldset-wrapper {
+	padding-left: 25px;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-booking-details-0-format,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-description-0-format,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-contact-details-0-format  {
+	text-align: right;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-booking-details-0-format a,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-description-0-format a,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div#edit-field-instance-contact-details-0-format a  {
+	font-size: 1.1em;
+}
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-title-0-value label[for="edit-field-instance-title-0-value"],
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.field--name-date legend,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-description-0-value label[for="edit-field-instance-description-0-value"],
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-booking-details-0-value label[for="edit-field-instance-booking-details-0-value"],
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-contact-details-0-value label[for="edit-field-instance-contact-details-0-value"] {
+	background-color: whitesmoke;
+	display: block;
+	font-size: 1.3em;
+    padding: 10px;
+}
+
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-description-0-value,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-booking-details-0-value,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-contact-details-0-value {
+	margin-bottom: 4px;
+}
+
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-description-0-format,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-booking-details-0-format,
+div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-field-instance-contact-details-0-format {
+	margin-top: 4px;
+    margin-bottom: 24px;
+}
