@@ -145,3 +145,8 @@ div.edit_event_instance form.eventinstance-lalg-event-edit-form div.form-item-fi
 	margin-top: 4px;
     margin-bottom: 24px;
 }
+
+/* Hide included and excluded dates when creating an event */
+form.eventseries-lalg-event-add-form div.field--name-excluded-dates, 
+form.eventseries-lalg-event-add-form div.field--name-included-dates 
+	{display: none !important;}
